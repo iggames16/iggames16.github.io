@@ -1,11 +1,13 @@
 CACHE MANIFEST
-# iggames16-20261203-v1-1405
+# iggames16-20261203-v1-1405-ui
 
 CACHE:
 index.html
 goldhen.bin
 f.ttf
 rpc_worker.js
+logo.png
+logo2.jpeg
 
 NETWORK:
 *
